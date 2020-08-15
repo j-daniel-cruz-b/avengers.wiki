@@ -1,1 +1,5 @@
-# Bienvenidos a la Wiki de los Vengadores de DC
+## Bienvenidos a la Wiki de los Vengadores de DC
+
+### Instalación
+
+[Instalación](Instalación)
